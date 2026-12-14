@@ -19,7 +19,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 ## Chosen track
 
 - [ ] **Track A – no programming:** the 5 initial exercises
-- [ ] **Track B – advanced (programming needed):** cross-domain digital twin and sensor data integration
+- [x] **Track B – advanced (programming needed):** cross-domain digital twin and sensor data integration
 - [ ] **Bonus:** I completed both tracks
 
 ---
@@ -119,9 +119,10 @@ _Optional: link to an output file or online result._
 
 **Result**
 
-![Exercise B1 result](figures/track-b/b1_result.png)
+![Exercise B1 result](figures/track-b/twin_twekkelerveld/Map%20Result.png)
+![Exercise B1 3D result](figures/track-b/twin_twekkelerveld/3D%20Result.png)
 
-_Optional: link to your code, an output file or an online result._
+[Folder Code](figures/track-b/starter_scripts/)
 
 **Reflection**
 
