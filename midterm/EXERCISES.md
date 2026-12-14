@@ -122,16 +122,16 @@ _Optional: link to an output file or online result._
 ![Exercise B1 result](figures/track-b/twin_twekkelerveld/Map%20Result.png)
 ![Exercise B1 3D result](figures/track-b/twin_twekkelerveld/3D%20Result.png)
 
-[Folder Code](figures/track-b/starter_scripts/)
+[Code Folder](https://github.com/OWNER/REPOSITORY/tree/BRANCH/midterm/figures/track-b/starter_scripts/)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I have built a small digital twin of Twekkelerveld in Enschede using only open data. The result is one GeoPackage with one building table that combines three areas: energy (demand and rooftop PV), ecology (tree canopy), and mobility (bus stops and charging points). This was my first experience doing coding with Python, and thankfully it worked successfully._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I had an issue with a PROJ error in 04_ecology.py. Rasterio was using an old proj.db from PostgreSQL because my system pointed to it. This problem was consuming much time. I solved it by activating the twin-course environment from environment.yml, selecting that interpreter in VS Code, and clearing the PROJ_LIB and PROJ_DATA variables before running the script again. Moreover, I also thought 05_mobility.py had an error because it was slow, but it actually worked and wrote 2571 buildings, 34 bus stops, and 7 charging points to the GeoPackage._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _Yes, it is very useful, and I will definitely use it in my final project. This exercise opened my eyes to what kind of data I can use directly. I now understand how open data from different providers can be joined into one building table, and how energy, ecology, and mobility can meet in one GeoPackage. I also learned to check the data in QGIS and to keep track of what each number means. For my final project, I will follow the same steps: collect open data, join it, and check where the data connects or does not connect._
 
 ### Exercise B2: Sensor data integration
 
