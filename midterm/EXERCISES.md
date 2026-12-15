@@ -122,7 +122,7 @@ _Optional: link to an output file or online result._
 ![Exercise B1 result](figures/track-b/twin_twekkelerveld/Map%20Result.png)
 ![Exercise B1 3D result](figures/track-b/twin_twekkelerveld/3D%20Result.png)
 
-[Code Folder](https://github.com/OWNER/REPOSITORY/tree/BRANCH/midterm/figures/track-b/starter_scripts/)
+[Code Folder](https://github.com/alfingemaperkasa09/3D_DT_Course/tree/main/midterm/figures/track-b/starter_scripts/)
 
 **Reflection**
 
@@ -140,7 +140,7 @@ _Optional: link to an output file or online result._
 ![Exercise B2 result](figures/track-b/Sensor.png)
 
 
-_[Code Folder](https://github.com/alfingemaperkasa09/3D_DT_Course/tree/main/midterm/figures/track-b/starter_scripts/)_
+_[Code Folder](https://drive.google.com/drive/folders/1drYDr3_l4n8yi5fpGW9_eTUNQVmWRz8T?usp=sharing)_
 
 **Reflection**
 
