@@ -140,13 +140,13 @@ _Optional: link to an output file or online result._
 ![Exercise B2 result](figures/track-b/Sensor.png)
 
 
-_[Code Folder](https://drive.google.com/drive/folders/1drYDr3_l4n8yi5fpGW9_eTUNQVmWRz8T?usp=sharing)_
+_[Code Folder](https://github.com/alfingemaperkasa09/3D_DT_Course/tree/main/midterm/figures/track-b/starter_scripts/)_
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I made a simple digital twin using temperature data in Enschede from the open-source RIVM Samen data. I used free data that anyone can access, and it worked quite well._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _At the beginning, I had some trouble because this was my first time writing in .html, .js, and .css files. It took me a long time to understand how they work together. I also got confused about why the display on the webpage was not updating. To solve this, I took my time to learn the code structure and fixed how the data updates on the web_
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _Yes, I will definitely use the information I learned from this exercise for my final digital twin project. I think real-time and open-source data are key to making a digital twin model more realistic and cheap._
