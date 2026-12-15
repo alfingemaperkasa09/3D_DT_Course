@@ -137,9 +137,10 @@ _Optional: link to an output file or online result._
 
 **Result**
 
-![Exercise B2 result](figures/track-b/b2_result.png)
+![Exercise B2 result](figures/track-b/Sensor.png)
 
-_Optional: link to your code, an output file or an online result._
+
+_[Code Folder](https://drive.google.com/drive/folders/1drYDr3_l4n8yi5fpGW9_eTUNQVmWRz8T?usp=sharing)_
 
 **Reflection**
 
