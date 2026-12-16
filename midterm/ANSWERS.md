@@ -128,16 +128,14 @@ Show the relationships and processes that need to occur in your Digital Twin.
 
 Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
 
-<!-- Uncomment and update this line to show your image:
-![UI mockup of the Digital Twin](figures/Simulasi.jpeg)
--->
+![UI mockup of the Digital Twin](figures/Simulation.jpeg)
 
 ### 4.2 User interaction and expected outcomes
 
 **How does the user interact with the Digital Twin?**
 
-_Your answer here._
+_The user interacts with the system through a straightforward, four-step workflow: first, uploading a .gpx route file (or choosing a preset race like the Enschede Marathon or Jakarta Running Festival) alongside their target finish time and race start schedule; second, clicking "Play" to control the 3D runner simulation with options to adjust playback speed (1x to 10x), pause at tough sections, or scrub through the interactive elevation timeline; third, switching between the automated Overhead Chase View behind the runner and a Free Camera to inspect 3D building shadows, terrain slopes, and landmarks; and finally, hovering over color-coded route segments or clicking timeline markers to explore segment-specific Grade-Adjusted Pace (GAP) targets, ambient temperatures, shade coverage, and tailored pacing and hydration advice._
 
 **What are the expected outcomes?**
 
-_Your answer here._
+_The system provides runners with four core benefits to optimize race-day execution: a course-specific pacing strategy using Grade-Adjusted Pace (min/km) to distribute effort logically across uphills, flats, and downhills rather than relying on a rigid average pace; a thermal and shade risk map that visually flags high-risk overheating zones like exposed, unshaded climbs versus shaded corridors; predictive "what-if" insights comparing how different start times, goal times, or weather scenarios impact heat stress and finish probability; and spatial confidence through a realistic 3D course preview that reduces pre-race anxiety while reinforcing pacing and hydration discipline._
