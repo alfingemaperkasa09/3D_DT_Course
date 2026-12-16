@@ -1,49 +1,50 @@
 # Midterm Assignment – Answer Sheet
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** _Alfin Gemaperkasa_
+**Date:** _16-12-2026_
 
 ## Preparation: existing Digital Twins
 
-### Example 1: _name of the Digital Twin_
+### Example 1: _Rouvy_
 
-**Link for access:** _URL_
-
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
-
-### Example 2: _name of the Digital Twin_
-
-**Link for access:** _URL_
+**Link for access:** _[URL](https://rouvy.com)_
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of the Digital Twin? | _Replicate real-world outdoor routes using video and 3D elevation data so athletes can train on famous courses from home._ |
+| What questions can it answer? | _- What do the terrain and elevation of a real course look and feel like?_<br>_- How fast can I finish a course under simulated incline resistance?_<br>_- How does my pace compare to other athletes on the same route?_ |
+| What is positive? | _High visual realism (real video + 3D avatars), automatic treadmill incline sync, and safe year-round indoor route practice._ |
+| What would you have done differently? | _Add outdoor weather/microclimate simulation and automated pacing/hydration strategies for real race prep._ |
+| Who are the target audience and stakeholders? | _- Audience: Indoor runners, cyclists, and triathletes_<br>_- Stakeholders: Smart fitness equipment makers, race organizers, and coaches._ |
+| How are outcomes measured? | _Real-time sensor-to-avatar sync accuracy, completion time, average pace/power, elevation gained, and leaderboard rank._ |
+
+### Example 2: _Strava 3D Maps_
+
+**Link for access:** _[URL](https://www.strava.com)_
+
+| Question | Answer |
+| --- | --- |
+| What is the goal of the Digital Twin? | _Create a high-resolution 3D topographic twin of outdoor routes so runners can plan, visualize, and analyze elevation, gradients, and post-run performance._ |
+| What questions can it answer? | _- Where are the steepest climbs, descents, and technical sections along a planned route?_<br>_- What was my Grade-Adjusted Pace (GAP) on hilly segments of a completed run?_<br>_- How do elevation, slope aspect, and terrain shading vary across a course?_ |
+| What is positive? | _High-resolution global 3D terrain (gradient, aspect, risk layers), reliable GAP effort metrics, and seamless GPS watch/GPX integration._ |
+| What would you have done differently? | _Add 3D urban building models for street-level shade tracking, and integrate predictive pre-race weather/heat warnings._ |
+| Who are the target audience and stakeholders? | _- Audience: Road/trail runners, hikers, outdoor adventurers, and coaches._<br>_- Stakeholders: Wearable brands (Garmin, Coros, Apple), race directors, and park authorities._ |
+| How are outcomes measured? | _Distance (km), elevation gain (m), slope gradient (%), GAP (min/km), route downloads/saves, and segment completions._ |
 
 ## 1. Decision Making
 
 ### 1.1 Your study case
 
-**Study case:** _Your answer here._
+**Study case:** _As recreational running grows in popularity, many amateur runners join major city races without a pacing plan that considers terrain slope, temperature, and sun exposure. To test our running Digital Twin in different climates and city layouts, we compare two major races: the Enschede Marathon in the Netherlands and the Jakarta Running Festival (JRF) in Indonesia. The Enschede Marathon takes place on a cool spring morning (10°C–16°C), moving from a mid-rise city center into open rural roads and parks, which tests how the model handles sudden drops in building shade and subtle elevation changes using Grade-Adjusted Pace (GAP). In contrast, JRF runs along Jakarta's high-rise business district from before dawn into a hot, humid morning (27°C–33°C, >75% humidity), testing how skyscraper shadows offer temporary cooling compared to open flyovers like Semanggi, helping runners adjust their pace and hydration to prevent overheating while still reaching their target finish time._
 
 **What is your Digital Twin goal?**
 
-_Your answer here._
+_Act as personal urban Digital Twin: it mirrors real-world terrain, 3D buildings, solar angles, and weather conditions so a runner can virtually experience and optimize their race strategy before stepping onto the actual course._
 
 **What questions can your Digital Twin answer?**
 
-- _Your answer here._
+_> What exact target pace and running technique should I apply on each uphill, flat, and downhill segment to achieve my overall goal finish time without burning out?_<br>_> What will the ambient temperature be throughout my run, and what percentage of the route is protected by 3D building shadows versus exposed to direct sunlight?_<br>_> Which sun-exposed, steep segments pose the highest risk of overheating, and how does my race experience change if I adjust my start time or target finish time in the 3D simulation?_
+
 
 **Who are your target audience and stakeholders?**
 
@@ -51,13 +52,14 @@ Add one row for each stakeholder.
 
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 | --- | --- | --- | --- | --- | --- |
-| _Name_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Level and short reason_ | _Level and short reason_ |
+| _Recreational Runners_ | _Amateur runners joining road races_ | _Hitting their goal finish time without burning out or overheating._ | _Clear 3D visualization, and practical segment pacing & hydration advice._ | _Low, Familiar with basic fitness maps (e.g., Strava), not raw GIS data._ | _Medium, Know basic running metrics, but struggle with slope and weather adjustments._ |
+| _Running Coaches & Clubs_                       | _Coaches and community leaders planning race strategies for amateur groups._                                     | _A data driven visual tool to brief runners on course elevation and heat risks._                                                                     | _Accurate slope segmentation, hourly temperature/shade metrics, and "What-If" start time simulations._                                                                           | _Medium, Read elevation profiles and GPX tracks well, without building 3D GIS models._                                                                          | _High, Deep expertise in running physiology, pacing, and thermoregulation._                                                                                       |
+| _Race Organizers & Medical Teams_                                                | _Marathon managers and medical crews ensuring runner safety._                                                                                                                 | _Fewer heat exhaustion cases and optimal placement of water/medical stations._                                                                                                                                                     | _Spatial mapping of high heat-stress zones (steep, unshaded climbs during peak heat)._                                                                                                                                                                                 | _Medium, Use maps for route logistics, needing intuitive visual risk overlays._                                                                                                                                                                | _High, Experts in race safety, crowd logistics, and heat-illness prevention._                                                                                                                                                                  |
+| _Urban Planners & GIS Researchers_                                                                                 | _Geoinformation specialists studying urban microclimates and outdoor sports._                                                                                                                                                                              | _Seamless integration of 3D terrain, buildings, weather, and movement data._                                                                                                                                                                                                                                   | _Accurate solar shadow modeling, transparent segmentation logic, and smooth 3D rendering._                                                                                                                                                                                                                                                                       | _High, Specialists in 3D city modeling, spatial analysis, and geospatial data._                                                                                                                                                                                                                                               | _Medium, Understand urban heat islands, though less focused on running physiology._                                                                                                                                                                                                                                               |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
-_Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
-
-_Your answer here._
+_To deliver a user-friendly experience without requiring GIS expertise, the Digital Twin allows runners to simply upload a .gpx route file along with their target finish time and race start schedule to generate a color-coded segmentation of uphill, flat, and downhill stretches with tailored pacing and hydration advice, accompanied by an interactive 3D overhead chase simulation over real terrain and buildings. Through this interface, users can clearly monitor key performance and environmental measurements for every segment, including their recommended Grade-Adjusted Pace (min/km), estimated split durations, segment distance (km), average slope gradient (%), and total elevation gain or loss (m), alongside hourly forecast temperatures (°C) and the percentage (%) of route exposure to direct sunlight versus 3D building shadows to help identify high overheating-risk zones._
 
 **How will you measure these outcomes?**
 
@@ -65,9 +67,10 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
-| _Example: Shaded sidewalks_ | _Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis._ | _% of sidewalk length_ | _Monthly_ |
-| _Indicator 1_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Indicator 2_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Route Shade Coverage_ | _Percentage of total GPX route distance covered by 3D building shadows during the scheduled race window, computed via solar angle projection and OSM building geometries._ | _% of total route distance_ | _Per simulation / pre-race_ |
+| _Target Finish Time Accuracy_ | _Percentage deviation between the sum of calculated Grade-Adjusted Pace (GAP) segment durations and the user's input goal finish time (target < 1% error)._ | _% time deviation_ | _Per simulation run_ |
+| _High Heat-Stress Zone Exposure_ | _Proportion of the course combining uphill gradients (> 2%), unshaded exposure (0% building shade), and ambient temperatures exceeding 27°C during the active race window._ | _% of total route distance_ | _Hourly during race window_ |
+| _3D Chase Simulation Smoothness_                                 | _Average rendering frame rate achieved while animating the runner avatar with the overhead behind-the-runner camera across 3D terrain and buildings (target ≥ 30 FPS)._                                                                                                                                                                            | _FPS (Frames Per Second)_                            | _Per simulation session_                            |
 
 Add as many indicators as you need.
 
@@ -79,7 +82,11 @@ Explain which data you need, whether it is available, and whether it is open sou
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
-| _Dataset_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _GPX Route Tracks_ | _Provides baseline route coordinates (lat, lon), distance, and elevation profiles_ | _Yes_ | _User-generated_ | _Official race archives / Public running platforms (e.g., Strava, Garmin Connect)_ | _Uploaded directly by the user via the web UI (.gpx) or downloaded from public race route repositories._ |
+| 3D Global Terrain (DEM)                   | _Renders realistic 3D topography in CesiumJS and ground-clamps the segmented running path._                                                                                   | Yes      | _Proprietary (Free tier available for research/non-commercial use)_                 | _Cesium Ion, Cesium World Terrain ([https://ion.cesium.com](https://ion.cesium.com))_                                                                                   | _Streamed directly in the CesiumJS frontend via the Cesium Ion REST API token._                                                                                                         |
+| _3D Building Footprints & Heights_                                          | _Used in Python to project shadow polygons and in CesiumJS to visualize urban skylines_                                                                                                                                                                              | _Partly (High coverage in city centers; some suburban buildings lack height tags)_         | _Open source (ODbL)_                                                                                    | _OpenStreetMap (OSM) & Cesium OSM Buildings ([https://www.openstreetmap.org](https://www.openstreetmap.org))_                                                                                                                                                                        | _Queried programmatically in Python via OSMnx (features_from_bbox) and streamed as 3D Tiles in CesiumJS._                                                                                                                                                                                        |
+| _Hourly Weather Forecast Data_                                                                            | _Supplies hourly ambient temperature (°C), relative humidity, and solar radiation to assess overheating risk._                                                                                                                                                                                                                                                                     | _Yes_                                                                                           | _Open source (CC-BY 4.0)_                                                                                                        | _Open-Meteo API ([https://open-meteo.com](https://open-meteo.com))_                                                                                                                                                                                                                                                                                     | _Fetched dynamically by the Python backend via HTTP GET requests using route centroid coordinates and race date/time._                                                                                                                                                                                                                                                                                                 |
+| _Solar Position Angles_                                                                                                          | _Computes solar azimuth and elevation angles at each runner timestamp to project accurate building shadows._                                                                                                                                                                                                                                                                                                                                                                                   | _Yes_                                                                                                | _Open source_                                                                                                                                 | _Python pvlib / pysolar libraries ([https://pvlib-python.readthedocs.io](https://pvlib-python.readthedocs.io))_                                                                                                                                                                                                                                                                                                                                                        | _Computed on-the-fly in the Python backend from trackpoint coordinates and simulated runner timestamps._                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
 Add as many datasets as you need.
 
@@ -87,25 +94,33 @@ Add as many datasets as you need.
 
 ### 3.1 How can the data interact with each other?
 
-_Your answer here._
+_To integrate these datasets seamlessly through spatial alignment and temporal synchronization, slope gradients from the uploaded GPX route are first combined with the user's target finish time via Grade-Adjusted Pace (GAP) modeling to assign an exact arrival timestamp to every coordinate. These coordinates and timestamps are then matched with hourly Open-Meteo API forecasts to map local ambient temperature (°C) and humidity, while simultaneously combining solar position angles (from pvlib/pysolar) with OpenStreetMap (OSM) building heights to project shadow polygons and calculate shade coverage (%) versus direct sun exposure. Finally, all processed metrics are merged into a unified time-series JSON fused with Cesium World Terrain and OSM Buildings in CesiumJS, driving the synchronized runner animation, real-time solar shadows, and overhead chase camera._
 
 ### 3.2 How can you process the data?
 
-_Your answer here._
+Data processing is handled in Python through five sequential stages:
+
+* **GPX Parsing & Terrain Profiling:** Parse the uploaded GPX track, smooth noisy GPS elevation data, resample points at regular intervals, and calculate segment distances and slope gradients (%).
+* **Temporal Modeling (GAP):** Apply a Grade-Adjusted Pace (GAP) model using the runner’s target finish time and start time to estimate realistic segment speeds and assign an exact arrival timestamp to each coordinate.
+* **Weather Data Interpolation:** Query the Open-Meteo API using the route's bounding coordinates and race time window, then temporally interpolate hourly ambient temperature (°C) and humidity values to match each waypoint's timestamp.
+* **Solar & Shadow Computation:** Calculate exact sun positions (azimuth and zenith/elevation angles) at each timestamp using `pvlib` or `pysolar`, and project shadow polygons from OpenStreetMap (OSM) building heights onto the route to determine binary shade status and total shade coverage (%).
+* **Data Serialization for 3D Visualization:** Merge all spatial, temporal, and environmental metrics into a unified time-series JSON structure formatted for synchronized playback with Cesium World Terrain and OSM Buildings in CesiumJS.
 
 ### 3.3 Flowchart
 
-Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+Show the relationships and processes that need to occur in your Digital Twin. 
 
-<!-- Uncomment and update this line to show your image:
-![Flowchart of the Digital Twin](figures/flowchart.png)
--->
-
+![Flowchart of the Digital Twin](figures/WorkFLOW.jpeg)
 ### 3.4 Methods and tools
 
 | Step | Method | Tool | Why this choice? |
 | --- | --- | --- | --- |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _GPX Parsing & Smoothing_ | _Trackpoint extraction, Haversine distance, and Savitzky-Golay filtering._ | _Python (gpxpy, SciPy)_ | _Removes GPS elevation noise while preserving true hill and slope contours._ |
+| _Gradient Segmentation_                          | _Local slope calculation (Ele/Dist) and RDP / Change-Point detection._                                                                           | _Python (ruptures / Shapely)_                        | _Partitions the route into homogeneous uphill, flat, and downhill segments._                                                                             |
+| _Weather Integration_                                                 | _Centroid-based REST API query and hourly linear temperature interpolation._                                                                                                                                                | _Python (requests, Open-Meteo API)_                                                     | _Provides free, accurate hourly temperature and humidity aligned with runner timestamps._                                                                                                                                                         |
+| _3D Shadow Analysis_                                                                      | _Solar angle modeling, 2D shadow projection, and point-in-polygon intersection._                                                                                                                                                                                                                           | _Python (OSMnx, pvlib, Shapely)_                                                                                        | _Accurately quantifies building shade coverage (%) versus direct sun exposure._                                                                                                                                                                                                                                                  |
+| _Pacing & Advisory Engine_                                                                                          | _Minetti’s metabolic cost model (GAP) and rule-based strategy logic._                                                                                                                                                                                                                                                                                                          | Python (FastAPI, Pandas)                                                                                                                        | _Distributes goal finish time across terrain slopes and generates heat/pacing tips._                                                                                                                                                                                                                                                                                                                                 |
+| _3D Render & Chase Animation_                                                                                                                    | _3D terrain/building rendering, SampledPositionProperty, and lookAtTransform camera._                                                                                                                                                                                                                                                                                                                                                                               | _CesiumJS (World Terrain & OSM Buildings)_                                                                                                                                                | _Delivers an interactive 3D Digital Twin with an elevated behind-the-runner chase view._                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 ## 4. Insights
 
@@ -114,7 +129,7 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
 
 <!-- Uncomment and update this line to show your image:
-![UI mockup of the Digital Twin](figures/ui-mockup.png)
+![UI mockup of the Digital Twin](figures/Simulasi.jpeg)
 -->
 
 ### 4.2 User interaction and expected outcomes
